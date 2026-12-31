@@ -1,10 +1,12 @@
 # Ahmad Rifai
 
-Full Stack Developer working across web and Android applications with React, Next.js, TypeScript, PHP/Laravel, and Kotlin.
+Full Stack Developer working across web and mobile applications with React, Next.js, TypeScript, PHP/Laravel, Flutter, Kotlin, and Go.
 
 ## Professional Experience
 
-At Wellmagic, I contribute to company web and mobile applications through API and interface features, bug fixes, access and security improvements, billing flows, and third-party integrations. GitLab recorded more than 1,400 contribution events on my profile during 2026, including pushes, issues, merge requests, and comments.
+At Wellmagic, I contribute to several private web and mobile products. I worked on one platform from an early development stage, using Next.js, TypeScript, PostgreSQL, and a Laravel/Filament CMS, and joined another Next.js/Strapi project during development. I also work on Flutter and Kotlin mobile applications connected to CMS workflows.
+
+My work includes API and interface features, bug fixes, access and security improvements, billing flows, and third-party integrations. I use AI coding agents in my development workflow and am currently exploring AI tools and applications. My GitLab profile recorded more than 1,400 contribution events in 2026, including pushes, issues, merge requests, and comments.
 
 Company projects are private, so this is a high-level summary without internal code or project details.
 
